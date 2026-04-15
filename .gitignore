@@ -1,10 +1,25 @@
-# Python virtual environments
+# --- Virtual environments ---
+.venv-arena/
 .venv/
 .venv-*/
 venv/
 env/
 ENV/
-*/Scripts/
-*/Lib/
-*/Include/
-pyvenv.cfg
+
+# --- Python cache / build artifacts ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# --- Local runtime data ---
+data/app.db
+*.db-shm
+*.db-wal
+
+# --- Temporary files ---
+*.tmp
+*.log
+*.pid
+*.lock
+__tmp_*.pyc.*
