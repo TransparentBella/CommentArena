@@ -1,0 +1,10 @@
+# Python virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+ENV/
+*/Scripts/
+*/Lib/
+*/Include/
+pyvenv.cfg
